@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ПрофиКлас – Учи чрез практика</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f3f7f4;
+      color: #24372d;
+    }
+    header {
+      background: linear-gradient(120deg, #176b48, #2b986b);
+      color: white;
+      padding: 65px 20px;
+      text-align: center;
+    }
+    header h1 { font-size: 44px; margin: 0 0 12px; }
+    header p { font-size: 19px; }
+    main {
+      max-width: 1100px;
+      margin: 45px auto;
+      padding: 0 20px;
+    }
+    h2 { text-align: center; margin-bottom: 30px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 22px;
+    }
+    .card {
+      background: white;
+      padding: 30px 22px;
+      border-radius: 16px;
+      box-shadow: 0 5px 18px #00000012;
+      text-align: center;
+    }
+    .card .symbol { font-size: 42px; }
+    .card h3 { color: #176b48; }
+    .card p { line-height: 1.6; }
+    .card button {
+      background: #176b48;
+      color: white;
+      border: 0;
+      padding: 12px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #66776b;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🌱 ПрофиКлас</h1>
+    <p>Учи чрез практика. Откривай. Експериментирай.</p>
+    <p>Интерактивна платформа за професионално образование</p>
+  </header>
+
+  <main>
+    <h2>Избери как искаш да учиш</h2>
+    <div class="grid">
+      <section class="card">
+        <div class="symbol">📚</div>
+        <h3>Уроци</h3>
+        <p>Учебни материали, изображения и практически примери.</p>
+        <button onclick="soon()">Разгледай</button>
+      </section>
+
+      <section class="card">
+        <div class="symbol">📝</div>
+        <h3>Самоподготовка</h3>
+        <p>Материали за самостоятелно учене и подготовка за изпити.</p>
+        <button onclick="soon()">Започни</button>
+      </section>
+
+      <section class="card">
+        <div class="symbol">✅</div>
+        <h3>Интерактивни упражнения</h3>
+        <p>Решавай задачи и получавай автоматична оценка.</p>
+        <button onclick="soon()">Упражнявай се</button>
+      </section>
+
+      <section class="card">
+        <div class="symbol">🚜</div>
+        <h3>Виртуални симулации</h3>
+        <p>Управлявай виртуална ферма и изпробвай технологии.</p>
+        <button onclick="soon()">Експериментирай</button>
+      </section>
+    </div>
+  </main>
+
+  <footer>ПрофиКлас © 2026 | Образование чрез практика</footer>
+
+  <script>
+    function soon() {
+      alert("Този раздел е в процес на разработка.");
+    }
+  </script>
+</body>
+</html>
